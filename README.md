@@ -78,6 +78,7 @@ I'm responsible for the **full product cycle**: conception, development, quality
 | [XAMÃ Store](https://github.com/Fabiano0306/xama-store) | Online storefront for a streetwear shop | HTML · CSS |
 | [Black Shark Suplementos](https://github.com/Fabiano0306/black-shark-suplementos) | Supplement e-commerce with cart and shipping calculation | React · TypeScript · Vite · Tailwind CSS · Express |
 | [Employee Attrition Prediction](https://github.com/Fabiano0306/employee-attrition-prediction) | Predicting employee turnover with machine learning and HR insights | Python · pandas · scikit-learn |
+| [Bill Payment Default Prediction](https://github.com/Fabiano0306/bill-payment-default-prediction) | Predicting late bill payments and risk-scoring reminders | Python · pandas · scikit-learn |
 
 ---
 
