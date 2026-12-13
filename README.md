@@ -97,6 +97,8 @@ Sou responsável pelo **ciclo completo do produto**: concepção, desenvolviment
 
 ### 📫 Vamos nos conectar
 
+Estou aberto a oportunidades como **Cientista de Dados Júnior**.
+
 [LinkedIn](https://www.linkedin.com/in/fabiano-costa-dev) · [Portfólio](https://fabianocostadev2026.netlify.app) · [LembreiPaguei](https://lembretedecontas.com.br)
 
 </div>
