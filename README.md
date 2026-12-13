@@ -1,52 +1,54 @@
 <div align="center">
 
-# Hi, I'm Fabiano Costa 👋
+# Olá, eu sou o Fabiano Costa 👋
 
-### Aspiring Data Scientist · Postgraduate in Data Science & AI
+### Cientista de Dados em formação · Pós-graduando em Ciência de Dados & IA
 
-**Python · SQL · Machine Learning · Statistics**
+**Python · SQL · Machine Learning · Estatística**
 
-📍 Taubaté/SP, Brazil · 🎓 Software Engineering student · 🚀 Creator of [LembreiPaguei](https://lembretedecontas.com.br)
+📍 Taubaté/SP, Brasil · 🎓 Estudante de Engenharia de Software · 🚀 Criador do [LembreiPaguei](https://lembretedecontas.com.br)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fabiano--costa--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiano-costa-dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5a4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fabianocostadev2026.netlify.app)
-[![LembreiPaguei](https://img.shields.io/badge/LembreiPaguei-Live_product-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://lembretedecontas.com.br)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Visitar-0ea5a4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fabianocostadev2026.netlify.app)
+[![LembreiPaguei](https://img.shields.io/badge/LembreiPaguei-Produto_no_ar-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://lembretedecontas.com.br)
+
+**Português (Brasil)** · [English version](README.en.md)
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## 👨‍💻 Sobre mim
 
-I'm transitioning into **Data Science** — that's the career I'm building. I'm pursuing a **postgraduate degree in Data Science & Artificial Intelligence** at Anhanguera and a **bachelor's degree in Software Engineering** at UniCesumar (2023–2028).
+Estou em transição para **Ciência de Dados** — é a carreira que estou construindo. Faço **pós-graduação em Ciência de Dados & Inteligência Artificial** na Anhanguera e **Engenharia de Software** na UniCesumar (2023–2028).
 
-My background combines business, people and technology: before this transition, I earned a degree in Human Resources Management (2020–2023) and worked as a Supervisor at Drogasil (2018–2023), leading teams and tracking operational and sales indicators. That experience taught me to **understand the problem before modeling the solution** — the mindset I bring to every data project.
+Minha trajetória combina negócio, pessoas e tecnologia: antes dessa transição, me formei em Gestão de Recursos Humanos (2020–2023) e trabalhei como Supervisor na Drogasil (2018–2023), liderando equipes e acompanhando indicadores operacionais e de vendas. Essa experiência me ensinou a **entender o problema antes de modelar a solução** — a mentalidade que levo para cada projeto de dados.
 
-🎯 **Goal:** work as a Data Scientist, using data, statistics and machine learning to solve real business problems.
-🔭 **Currently:** deepening my skills in Python, SQL, exploratory data analysis, statistics and machine learning.
-💡 **Also:** I build and ship real web products — I don't just study, I put things live.
+🎯 **Objetivo:** trabalhar como Cientista de Dados, usando dados, estatística e Machine Learning para resolver problemas reais de negócio.
+🔭 **Atualmente:** aprofundando Python, SQL, análise exploratória de dados, estatística e Machine Learning.
+💡 **Além disso:** construo e publico produtos web reais — não fico só no estudo, coloco no ar.
 
 ---
 
-## 🚀 Featured project
+## 🚀 Projeto em destaque
 
-### [LembreiPaguei](https://lembretedecontas.com.br) — my own product, live in production
+### [LembreiPaguei](https://lembretedecontas.com.br) — meu produto, no ar em produção
 
-A bill-reminder and financial organization platform that helps people avoid late payments and interest charges.
+Plataforma de lembrete de contas e organização financeira que ajuda as pessoas a evitar atrasos e juros.
 
-- 📅 Bill tracking with due dates, categories and recurrence, plus overdue/upcoming views
-- 🧾 Boleto (bank slip) reading to auto-fill amount and due date
-- 📊 Financial dashboard with monthly totals, paid percentage, financial score and AI-generated insight
-- 🎯 Income, categories, financial goals and a due-date calendar
-- 📈 Reports with export to CSV, PDF, Excel and JSON
-- 💳 Free and premium plans with recurring subscription
+- 📅 Controle de contas com vencimentos, categorias e recorrência, com visão de vencidas e próximas
+- 🧾 Leitura de boleto para preencher valor e vencimento automaticamente
+- 📊 Dashboard financeiro com totais mensais, percentual pago, score financeiro e insight gerado por IA
+- 🎯 Receitas, categorias, metas financeiras e calendário de vencimentos
+- 📈 Relatórios com exportação para CSV, PDF, Excel e JSON
+- 💳 Planos gratuito e premium com assinatura recorrente
 
-I'm responsible for the **full product cycle**: conception, development, quality testing and continuous improvement based on real usage.
+Sou responsável pelo **ciclo completo do produto**: concepção, desenvolvimento, testes de qualidade e melhoria contínua a partir do uso real.
 **Stack:** React · TypeScript · Supabase
 
 ---
 
-## 🧠 Data Science stack
+## 🧠 Stack de Ciência de Dados
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -55,11 +57,11 @@ I'm responsible for the **full product cycle**: conception, development, quality
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-- Exploratory data analysis, data cleaning and visualization
-- Statistics applied to business problems
-- Machine learning models — training, evaluation and interpretation
+- Análise exploratória de dados, limpeza e visualização
+- Estatística aplicada a problemas de negócio
+- Modelos de Machine Learning — treino, avaliação e interpretação
 
-## 💻 Web development stack
+## 💻 Stack de desenvolvimento web
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -69,34 +71,32 @@ I'm responsible for the **full product cycle**: conception, development, quality
 
 ---
 
-## 📂 Other projects
+## 📂 Projetos
 
-| Project | Description | Stack |
+| Projeto | Descrição | Stack |
 |---|---|---|
-| [SQL Business Analysis](https://github.com/Fabiano0306/sql-business-analysis) | Revenue seasonality, RFM segmentation, cohort retention and product Pareto on 1M+ e-commerce transactions | SQL · SQLite · CTEs · Window Functions |
-| [Cialu Amor Próprio](https://github.com/Fabiano0306/cialu-amor-proprio) | Institutional website for a psychologist | React · TypeScript · Tailwind |
-| [AgendAI Nails](https://github.com/Fabiano0306/agendai-nails) | Scheduling system for nail designers | React · TypeScript · Supabase |
-| [XAMÃ Store](https://github.com/Fabiano0306/xama-store) | Online storefront for a streetwear shop | HTML · CSS |
-| [Black Shark Suplementos](https://github.com/Fabiano0306/black-shark-suplementos) | Supplement e-commerce with cart and shipping calculation | React · TypeScript · Vite · Tailwind CSS · Express |
-| [Employee Attrition Prediction](https://github.com/Fabiano0306/employee-attrition-prediction) | Predicting employee turnover with machine learning and HR insights | Python · pandas · scikit-learn |
-| [Bill Payment Default Prediction](https://github.com/Fabiano0306/bill-payment-default-prediction) | Predicting late bill payments and risk-scoring reminders | Python · pandas · scikit-learn |
+| [SQL Business Analysis](https://github.com/Fabiano0306/sql-business-analysis) | Sazonalidade de receita, segmentação RFM, retenção por coorte e Pareto de produtos sobre 1M+ transações de e-commerce | SQL · SQLite · CTEs · Window Functions |
+| [Employee Attrition Prediction](https://github.com/Fabiano0306/employee-attrition-prediction) | Previsão de turnover com Machine Learning e insights de RH | Python · pandas · scikit-learn |
+| [Bill Payment Default Prediction](https://github.com/Fabiano0306/bill-payment-default-prediction) | Previsão de atraso de contas e lembretes por faixa de risco | Python · pandas · scikit-learn |
+| [Black Shark Suplementos](https://github.com/Fabiano0306/black-shark-suplementos) | E-commerce de suplementos com carrinho e cálculo de frete | React · TypeScript · Vite · Tailwind CSS · Express |
+| [Cialu Amor Próprio](https://github.com/Fabiano0306/cialu-amor-proprio) | Site institucional para psicóloga | React · TypeScript · Tailwind |
+| [AgendAI Nails](https://github.com/Fabiano0306/agendai-nails) | Sistema de agendamento para nail designers | React · TypeScript · Supabase |
+| [XAMÃ Store](https://github.com/Fabiano0306/xama-store) | Loja virtual de streetwear | HTML · CSS |
 
 ---
 
-## 🎓 Education
+## 🎓 Formação
 
-- **Postgraduate degree in Data Science & AI** — Anhanguera *(in progress)*
-- **Bachelor's in Software Engineering** — UniCesumar *(2023–2028)*
-- **Technologist degree in Human Resources Management** *(2020–2023)*
+- **Pós-graduação em Ciência de Dados & IA** — Anhanguera *(em andamento)*
+- **Engenharia de Software** — UniCesumar *(2023–2028)*
+- **Tecnólogo em Gestão de Recursos Humanos** *(2020–2023)*
 
 ---
 
 <div align="center">
 
-### 📫 Let's connect
+### 📫 Vamos nos conectar
 
-I'm open to opportunities as a **Junior Data Scientist**.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiano-costa-dev)
+[LinkedIn](https://www.linkedin.com/in/fabiano-costa-dev) · [Portfólio](https://fabianocostadev2026.netlify.app) · [LembreiPaguei](https://lembretedecontas.com.br)
 
 </div>
