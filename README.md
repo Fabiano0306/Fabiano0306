@@ -73,6 +73,7 @@ I'm responsible for the **full product cycle**: conception, development, quality
 
 | Project | Description | Stack |
 |---|---|---|
+| [SQL Business Analysis](https://github.com/Fabiano0306/sql-business-analysis) | Revenue seasonality, RFM segmentation, cohort retention and product Pareto on 1M+ e-commerce transactions | SQL · SQLite · CTEs · Window Functions |
 | [Cialu Amor Próprio](https://github.com/Fabiano0306/cialu-amor-proprio) | Institutional website for a psychologist | React · TypeScript · Tailwind |
 | [AgendAI Nails](https://github.com/Fabiano0306/agendai-nails) | Scheduling system for nail designers | React · TypeScript · Supabase |
 | [XAMÃ Store](https://github.com/Fabiano0306/xama-store) | Online storefront for a streetwear shop | HTML · CSS |
