@@ -20,9 +20,9 @@
 
 ## 👨‍💻 Sobre mim
 
-Estou em transição para **Ciência de Dados** — é a carreira que estou construindo. Faço **pós-graduação em Ciência de Dados & Inteligência Artificial** na Anhanguera e **Engenharia de Software** na UniCesumar (2023–2028).
+Estou em transição para **Ciência de Dados**, é a carreira que estou construindo. Faço **pós-graduação em Ciência de Dados & Inteligência Artificial** na Anhanguera e **Engenharia de Software** na UniCesumar (2023–2028).
 
-Minha trajetória combina negócio, pessoas e tecnologia: antes dessa transição, me formei em Gestão de Recursos Humanos (2020–2023) e trabalhei como Supervisor na Drogasil (2018–2023), liderando equipes e acompanhando indicadores operacionais e de vendas. Essa experiência me ensinou a **entender o problema antes de modelar a solução** — a mentalidade que levo para cada projeto de dados.
+Minha trajetória combina negócio, pessoas e tecnologia: antes dessa transição, me formei em Gestão de Recursos Humanos (2020–2023) e trabalhei como Supervisor na Drogasil (2018–2023), liderando equipes e acompanhando indicadores operacionais e de vendas. Essa experiência me ensinou a **entender o problema antes de modelar a solução**, a mentalidade que levo para cada projeto de dados.
 
 🎯 **Objetivo:** trabalhar como Cientista de Dados, usando dados, estatística e Machine Learning para resolver problemas reais de negócio.
 🔭 **Atualmente:** aprofundando Python, SQL, análise exploratória de dados, estatística e Machine Learning.
@@ -32,7 +32,7 @@ Minha trajetória combina negócio, pessoas e tecnologia: antes dessa transiçã
 
 ## 🚀 Projeto em destaque
 
-### [LembreiPaguei](https://lembretedecontas.com.br) — meu produto, no ar em produção
+### [LembreiPaguei](https://lembretedecontas.com.br), meu produto, no ar em produção
 
 Plataforma de lembrete de contas e organização financeira que ajuda as pessoas a evitar atrasos e juros.
 
@@ -59,7 +59,7 @@ Sou responsável pelo **ciclo completo do produto**: concepção, desenvolviment
 
 - Análise exploratória de dados, limpeza e visualização
 - Estatística aplicada a problemas de negócio
-- Modelos de Machine Learning — treino, avaliação e interpretação
+- Modelos de Machine Learning, treino, avaliação e interpretação
 
 ## 💻 Stack de desenvolvimento web
 
