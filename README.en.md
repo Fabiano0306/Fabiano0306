@@ -75,6 +75,7 @@ I'm responsible for the **full product cycle**: conception, development, quality
 
 | Project | Description | Stack |
 |---|---|---|
+| [SQL Taxi Traffic Analysis](https://github.com/Fabiano0306/sql-taxi-traffic-analysis) | Chicago taxi traffic on BigQuery: speed by hour, volume by year and payment type, in 6 queries tested one by one | SQL · BigQuery · CTEs · Aggregations |
 | [SQL Business Analysis](https://github.com/Fabiano0306/sql-business-analysis) | Revenue seasonality, RFM segmentation, cohort retention and product Pareto on 1M+ e-commerce transactions | SQL · SQLite · CTEs · Window Functions |
 | [Employee Attrition Prediction](https://github.com/Fabiano0306/employee-attrition-prediction) | Predicting employee turnover with machine learning and HR insights | Python · pandas · scikit-learn |
 | [Bill Payment Default Prediction](https://github.com/Fabiano0306/bill-payment-default-prediction) | Predicting late bill payments and risk-scoring reminders | Python · pandas · scikit-learn |
@@ -90,6 +91,7 @@ I'm responsible for the **full product cycle**: conception, development, quality
 - **Postgraduate degree in Data Science & AI** — Anhanguera *(in progress)*
 - **Bachelor's in Software Engineering** — UniCesumar *(2023–2028)*
 - **Technologist degree in Human Resources Management** *(2020–2023)*
+- **Intro to SQL** — Kaggle *(Dec 2026)* · [certificate](https://www.kaggle.com/learn/certification/fabianocostasantos/intro-to-sql)
 
 ---
 
