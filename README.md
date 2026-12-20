@@ -6,7 +6,7 @@
 
 **Python · SQL · Machine Learning · Estatística**
 
-📍 Taubaté/SP, Brasil · 🎓 Estudante de Engenharia de Software · 🚀 Criador do [LembreiPaguei](https://lembretedecontas.com.br)
+📍 Taubaté/SP, Brasil · 🎓 Estudante de Engenharia de Software · 🚀 Criador do [LembreiPaguei](https://lembretedecontas.com.br) · [Currículo (PDF)](curriculo-fabiano-costa.pdf) · [Resume (PDF)](resume-fabiano-costa.pdf)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fabiano--costa--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiano-costa-dev)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Visitar-0ea5a4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fabianocostadev2026.netlify.app)
@@ -32,7 +32,7 @@ Minha trajetória combina negócio, pessoas e tecnologia: antes dessa transiçã
 
 ## 🚀 Projeto em destaque
 
-### [LembreiPaguei](https://lembretedecontas.com.br), meu produto, no ar em produção
+### [LembreiPaguei](https://lembretedecontas.com.br) · [Currículo (PDF)](curriculo-fabiano-costa.pdf) · [Resume (PDF)](resume-fabiano-costa.pdf), meu produto, no ar em produção
 
 Plataforma de lembrete de contas e organização financeira que ajuda as pessoas a evitar atrasos e juros.
 
@@ -101,6 +101,6 @@ Sou responsável pelo **ciclo completo do produto**: concepção, desenvolviment
 
 Estou aberto a oportunidades como **Cientista de Dados Júnior**.
 
-[LinkedIn](https://www.linkedin.com/in/fabiano-costa-dev) · [Portfólio](https://fabianocostadev2026.netlify.app) · [LembreiPaguei](https://lembretedecontas.com.br)
+[LinkedIn](https://www.linkedin.com/in/fabiano-costa-dev) · [Portfólio](https://fabianocostadev2026.netlify.app) · [LembreiPaguei](https://lembretedecontas.com.br) · [Currículo (PDF)](curriculo-fabiano-costa.pdf) · [Resume (PDF)](resume-fabiano-costa.pdf)
 
 </div>

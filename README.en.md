@@ -103,4 +103,6 @@ I'm open to opportunities as a **Junior Data Scientist**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiano-costa-dev)
 
+[Resume (PDF)](resume-fabiano-costa.pdf) · [Currículo (PDF)](curriculo-fabiano-costa.pdf)
+
 </div>
